@@ -28,13 +28,13 @@ A simple RESTful API built using **FastAPI + SQLAlchemy + SQLite** that performs
 ---
 
 ## Project Structure
-student_api/
-├── main.py
-├── database.py
-├── models.py
-├── schemas.py
-├── students.db (auto-created)
-└── README.md
+    student_api/
+    ├── main.py
+    ├── database.py
+    ├── models.py
+    ├── schemas.py
+    ├── students.db (auto-created)
+    └── README.md
 
 
 ---
